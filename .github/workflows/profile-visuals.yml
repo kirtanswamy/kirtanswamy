@@ -1,0 +1,173 @@
+name: Profile signal and contribution animations
+
+on:
+  schedule:
+    # 06:47 Asia/Kolkata (UTC is used by GitHub cron)
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
+jobs:
+  refresh-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v7.0.1
+
+      - name: Refresh recent public activity
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import re
+          import urllib.request
+          from pathlib import Path
+
+          token = os.environ["GH_TOKEN"]
+          request = urllib.request.Request(
+              "https://api.github.com/users/kirtanswamy/events/public?per_page=100",
+              headers={
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": f"Bearer {token}",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "User-Agent": "kirtanswamy-profile-readme",
+              },
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              events = json.load(response)
+
+          def summarize(event):
+              event_type = event.get("type", "")
+              payload = event.get("payload") or {}
+              repo = (event.get("repo") or {}).get("name", "")
+              created = (event.get("created_at") or "")[:10]
+
+              # Keep links and labels predictable when rendering API data as Markdown.
+              if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
+                  return None
+
+              repo_url = f"https://github.com/{repo}"
+              label = None
+              target_url = repo_url
+
+              if event_type == "PushEvent":
+                  count = payload.get("size") or len(payload.get("commits") or [])
+                  label = f"PUSH · {count} commit(s)"
+              elif event_type == "PullRequestEvent":
+                  action = (payload.get("action") or "updated").upper()
+                  number = payload.get("number")
+                  label = f"PR {action}" + (f" #{number}" if number else "")
+                  if isinstance(number, int):
+                      target_url = f"{repo_url}/pull/{number}"
+              elif event_type == "IssuesEvent":
+                  action = (payload.get("action") or "updated").upper()
+                  issue = payload.get("issue") or {}
+                  number = issue.get("number")
+                  label = f"ISSUE {action}" + (f" #{number}" if number else "")
+                  if isinstance(number, int):
+                      target_url = f"{repo_url}/issues/{number}"
+              elif event_type == "IssueCommentEvent":
+                  issue = payload.get("issue") or {}
+                  number = issue.get("number")
+                  label = "COMMENT" + (f" on #{number}" if number else "")
+                  if isinstance(number, int):
+                      target_url = f"{repo_url}/issues/{number}"
+              elif event_type == "PullRequestReviewEvent":
+                  review = payload.get("review") or {}
+                  number = (payload.get("pull_request") or {}).get("number")
+                  label = "PR REVIEW" + (f" on #{number}" if number else "")
+                  if isinstance(number, int):
+                      target_url = f"{repo_url}/pull/{number}"
+              elif event_type == "ReleaseEvent":
+                  release = payload.get("release") or {}
+                  tag = release.get("tag_name") or "release"
+                  label = f"RELEASE · {tag}"
+                  target_url = release.get("html_url") or repo_url
+              elif event_type == "CreateEvent":
+                  ref_type = (payload.get("ref_type") or "ref").upper()
+                  label = f"CREATED · {ref_type}"
+              elif event_type == "ForkEvent":
+                  label = "FORKED"
+              elif event_type == "WatchEvent":
+                  label = "STARRED"
+              else:
+                  return None
+
+              return f"- `{created}` `{label}` · [{repo}]({target_url})"
+
+          lines = []
+          for event in events:
+              line = summarize(event)
+              if line:
+                  lines.append(line)
+              if len(lines) == 4:
+                  break
+
+          if not lines:
+              lines = [
+                  "- `IDLE` · No recent public events were returned by GitHub's activity feed."
+              ]
+
+          start = "<!--RECENT_ACTIVITY:start-->"
+          end = "<!--RECENT_ACTIVITY:end-->"
+          readme_path = Path("README.md")
+          readme = readme_path.read_text(encoding="utf-8")
+
+          if start not in readme or end not in readme:
+              raise RuntimeError("Recent activity markers are missing from README.md")
+
+          before, remainder = readme.split(start, 1)
+          _, after = remainder.split(end, 1)
+          updated = before + start + "\n" + "\n".join(lines) + "\n" + end + after
+          readme_path.write_text(updated, encoding="utf-8")
+          print(f"Rendered {len(lines)} recent public activity item(s).")
+          PY
+
+      - name: Commit activity refresh when content changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Activity feed is unchanged."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: refresh public activity feed"
+            git push
+          fi
+
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@v5.0.0
+        with:
+          github_user_name: kirtanswamy
+          games: pacman
+          player_style: opportunistic
+          hide_month_labels: true
+
+      - name: Generate green contribution snake
+        uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: kirtanswamy
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%2322C55E&color_dots=%230d1117,%23143B2A,%23165D3B,%231B8F53,%2322C55E
+
+      - name: Publish both animations to the output branch
+        uses: crazy-max/ghaction-github-pages@v5.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "chore: refresh contribution animations"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
