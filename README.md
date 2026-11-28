@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/.github/assets/terminal-header.svg" width="100%" alt="Kirtan Swamy — terminal session header" />
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=760&lines=ECE+%40+SRMIST+%2F+CHENNAI;PUBLIC+HEALTH+TECH+%2F+INTERACTIVE+SYSTEMS;BUILDING+TOOLS+THAT+DO+USEFUL+THINGS" alt="ECE undergraduate, public health tech, interactive systems" />
 
 <p><strong>ECE undergraduate @ SRMIST</strong> · Building public-health tools, interactive engineering experiences, and practical AI systems.</p>
@@ -82,18 +80,7 @@
 
 </div>
 
-### <code>05 / RECENT ACTIVITY</code>
-
-<sub>Latest public GitHub events · refreshed daily by GitHub Actions</sub>
-
-<!--RECENT_ACTIVITY:start-->
-- `2026-11-27` `PUSHED` · [kirtanswamy/kirtan-portfolio](https://github.com/kirtanswamy/kirtan-portfolio)
-- `2026-11-26` `PUSHED` · [kirtanswamy/kirtan-portfolio](https://github.com/kirtanswamy/kirtan-portfolio)
-- `2026-11-25` `PUSHED` · [kirtanswamy/kirtan-portfolio](https://github.com/kirtanswamy/kirtan-portfolio)
-- `2026-11-24` `PUSHED` · [kirtanswamy/kirtan-portfolio](https://github.com/kirtanswamy/kirtan-portfolio)
-<!--RECENT_ACTIVITY:end-->
-
-### <code>06 / GET IN TOUCH</code>
+### <code>05 / GET IN TOUCH</code>
 
 Building something thoughtful in civic tech, public health, interactive engineering, or developer tooling? Let's compare notes.
 
@@ -102,7 +89,7 @@ Building something thoughtful in civic tech, public health, interactive engineer
 - **LinkedIn:** [Kirtan Swamy](https://www.linkedin.com/in/kirtan-swamy-55798138a)
 - **Email:** [kirtanswamy18@gmail.com](mailto:kirtanswamy18@gmail.com)
 
-### <code>07 / FOR AGENTS</code>
+### <code>06 / FOR AGENTS</code>
 
 <details>
 <summary><code>open agent context // accurate context, no hallucinated lore</code></summary>
