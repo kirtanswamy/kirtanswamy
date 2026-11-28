@@ -10,9 +10,7 @@
 
 <p>
   <a href="https://github.com/kirtanswamy"><img src="https://img.shields.io/github/followers/kirtanswamy?label=FOLLOWERS&style=flat-square&color=22C55E&labelColor=0d1117" alt="GitHub followers" /></a>
-  <a href="https://github.com/kirtanswamy?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC%20REPOS-OPEN%20SOURCE-22C55E?style=flat-square&labelColor=0d1117" alt="Public repositories" /></a>
-  <a href="https://github.com/kirtanswamy/BUSHO"><img src="https://img.shields.io/github/stars/kirtanswamy/BUSHO?label=BUSHO%20STARS&style=flat-square&color=22C55E&labelColor=0d1117" alt="BUSHO GitHub stars" /></a>
-  <a href="https://github.com/kirtanswamy/chhutti-ke-baad"><img src="https://img.shields.io/github/stars/kirtanswamy/chhutti-ke-baad?label=CHHUTTI%20STARS&style=flat-square&color=22C55E&labelColor=0d1117" alt="Chhutti ke Baad GitHub stars" /></a>
+  <a href="https://github.com/kirtanswamy?tab=repositories"><img src="https://img.shields.io/github/repos/kirtanswamy?label=PUBLIC%20REPOS&style=flat-square&color=22C55E&labelColor=0d1117" alt="Public repositories" /></a>
 </p>
 
 <p>
@@ -47,9 +45,9 @@ MODE      prototype → test → refine → ship
 
 | Project | The idea | Links |
 |:--|:--|:--|
-| **BUSHO** <br/><sub>Public Health Tech</sub> | A frontline stockout coordination and reporting layer for PHCs, HWCs / Ayushman Arogya Mandirs, and Jan Aushadhi Kendras. Includes an Expo-based worker app with Supabase. Designed to support dated observations, review, and fulfilment evidence — **not replace official inventory registers or procurement authority**. | [Live site](https://busho.de5.net/) · [Source](https://github.com/kirtanswamy/BUSHO) |
+| **BUSHO** <br/><sub>Public Health Tech</sub> | A frontline stockout coordination and reporting layer for PHCs, HWCs / Ayushman Arogya Mandirs, and Jan Aushadhi Kendras. Includes an Expo-based worker app with Supabase. Designed to support dated observations, review, and fulfilment evidence — **not replace official inventory registers or procurement authority**. | [Live site](https://busho.de5.net/) · [Source](https://github.com/kirtanswamy/BUSHO) · [![stars](https://img.shields.io/github/stars/kirtanswamy/BUSHO?style=flat-square&color=22C55E&labelColor=0d1117)](https://github.com/kirtanswamy/BUSHO/stargazers) |
 | **ElectroLab** <br/><sub>Interactive Engineering</sub> | A browser-based circuit simulator and lab environment, including a Shockley diode model and interactive sweeps. | [Repository](https://github.com/kirtanswamy/ElectroLab) <br/><sub>Source currently private</sub> |
-| **Chhutti ke Baad** <br/><sub>Creative Web</sub> | A nostalgic Indian ambient web experience: after-school atmosphere, room-lighting modes, and little details that feel like home. | [Live site](https://chhutti-ke-baad.vercel.app/) · [Source](https://github.com/kirtanswamy/chhutti-ke-baad) |
+| **Chhutti ke Baad** <br/><sub>Creative Web</sub> | A nostalgic Indian ambient web experience: after-school atmosphere, room-lighting modes, and little details that feel like home. | [Live site](https://chhutti-ke-baad.vercel.app/) · [Source](https://github.com/kirtanswamy/chhutti-ke-baad) · [![stars](https://img.shields.io/github/stars/kirtanswamy/chhutti-ke-baad?style=flat-square&color=22C55E&labelColor=0d1117)](https://github.com/kirtanswamy/chhutti-ke-baad/stargazers) |
 
 ### `04 / STACK`
 
