@@ -1,6 +1,9 @@
 name: Profile signal and contribution animations
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     # 06:47 Asia/Kolkata (UTC is used by GitHub cron)
     - cron: "17 1 * * *"
@@ -146,6 +149,11 @@ jobs:
             git commit -m "chore: refresh public activity feed"
             git push
           fi
+
+      - name: Generate live profile metrics
+        run: python .github/scripts/generate-profile-stats.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Pac-Man contribution graph
         uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
