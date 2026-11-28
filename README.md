@@ -11,6 +11,7 @@
 </p>
 
 <p>
+  <a href="https://img.shields.io/github/actions/workflow/status/kirtanswamy/kirtanswamy/profile-visuals.yml?branch=main&style=flat-square&label=PROFILE%20SYNC&color=22C55E&labelColor=0d1117"><img src="https://img.shields.io/github/actions/workflow/status/kirtanswamy/kirtanswamy/profile-visuals.yml?branch=main&style=flat-square&label=PROFILE%20SYNC&color=22C55E&labelColor=0d1117" alt="Profile sync workflow status" /></a>
   <a href="https://www.linkedin.com/in/kirtan-swamy-55798138a">LINKEDIN</a>
   &nbsp;·&nbsp;
   <a href="mailto:kirtanswamy18@gmail.com">EMAIL</a>
