@@ -48,6 +48,14 @@
   <sub>Live public GitHub metrics · contributions and pull requests cover the last 12 months</sub>
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-light.svg" />
+    <img src="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-dark.svg" width="100%" alt="Neofetch-style terminal profile showing Kirtan's host, IDE, languages, stack, current projects, and focus areas" />
+  </picture>
+</div>
+
 ---
 
 ### <code>02 / WHAT I WORK ON</code>
