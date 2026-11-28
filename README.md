@@ -1,22 +1,9 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=760&lines=ECE+%40+SRMIST+%2F+CHENNAI;PUBLIC+HEALTH+TECH+%2F+INTERACTIVE+SYSTEMS;BUILDING+TOOLS+THAT+DO+USEFUL+THINGS" alt="ECE undergraduate, public health tech, interactive systems" />
-
-<p><strong>ECE undergraduate @ SRMIST</strong> · Building public-health tools, interactive engineering experiences, and practical AI systems.</p>
-
-<p>
-  <code>builder</code> &nbsp; <code>engineering in progress</code> &nbsp; <code>shipping over showing</code>
-</p>
-
-<p>
-  <a href="https://img.shields.io/github/actions/workflow/status/kirtanswamy/kirtanswamy/profile-visuals.yml?branch=main&style=flat-square&label=PROFILE%20SYNC&color=22C55E&labelColor=0d1117"><img src="https://img.shields.io/github/actions/workflow/status/kirtanswamy/kirtanswamy/profile-visuals.yml?branch=main&style=flat-square&label=PROFILE%20SYNC&color=22C55E&labelColor=0d1117" alt="Profile sync workflow status" /></a>
-  <a href="https://www.linkedin.com/in/kirtan-swamy-55798138a">LINKEDIN</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:kirtanswamy18@gmail.com">EMAIL</a>
-  &nbsp;·&nbsp;
-  <a href="https://instagram.com/kirtanswamyy">INSTAGRAM</a>
-</p>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-light.svg" />
+    <img src="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-dark.svg" width="100%" alt="Neofetch-style terminal profile showing Kirtan's host, IDE, languages, stack, current projects, and focus areas" />
+  </picture>
 </div>
 
 ---
@@ -46,13 +33,7 @@
   <sub>Live public GitHub metrics · contributions and pull requests cover the last 12 months</sub>
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-light.svg" />
-    <img src="https://raw.githubusercontent.com/kirtanswamy/kirtanswamy/main/assets/neofetch-dark.svg" width="100%" alt="Neofetch-style terminal profile showing Kirtan's host, IDE, languages, stack, current projects, and focus areas" />
-  </picture>
-</div>
+
 
 ---
 
