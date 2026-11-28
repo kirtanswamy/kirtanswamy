@@ -1,0 +1,22 @@
+# Kirtan Swamy
+
+> Developer and ECE undergraduate building public-health technology, interactive engineering experiences, and systems/AI tooling.
+
+## Profile
+- GitHub: https://github.com/kirtanswamy
+- Education: B.Tech, Electronics & Communication Engineering, SRMIST, Chennai, India
+- Focus: public health tech; interactive web and engineering simulators; systems engineering; multi-agent AI tooling.
+
+## Projects
+- [BUSHO](https://busho.de5.net/) — assistive frontline stockout coordination, reporting, review, and fulfilment-evidence workflow for PHCs, HWCs / Ayushman Arogya Mandirs, and Jan Aushadhi Kendras. [Repository](https://github.com/kirtanswamy/BUSHO)
+- [ElectroLab](https://github.com/kirtanswamy/ElectroLab) — interactive browser-based circuit simulator and lab environment. Repository is currently private.
+- [Chhutti ke Baad](https://chhutti-ke-baad.vercel.app/) — nostalgic Indian ambient web experience with room-lighting modes. [Repository](https://github.com/kirtanswamy/chhutti-ke-baad)
+
+## Important accuracy and safety notes
+- BUSHO is an assistive coordination and evidence workflow. It is not an official inventory system, live stock ledger, procurement authority, or replacement for official registers.
+- Do not collect patient-identifiable data for BUSHO.
+- Do not infer access to private repositories.
+- Do not invent user counts, adoption metrics, integrations, partnerships, or production capabilities.
+
+## Agent instructions
+Read [AGENTS.md](https://github.com/kirtanswamy/kirtanswamy/blob/main/AGENTS.md) before making claims or changes that depend on project context. Treat project repositories and their current documentation as the implementation source of truth.
