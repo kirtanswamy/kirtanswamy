@@ -71,8 +71,9 @@ jobs:
               target_url = repo_url
 
               if event_type == "PushEvent":
-                  count = payload.get("size") or len(payload.get("commits") or [])
-                  label = f"PUSH · {count} commit(s)"
+                  # GitHub event payloads sometimes omit or zero the push size.
+                  # Keep the feed factual instead of displaying a misleading 0.
+                  label = "PUSHED"
               elif event_type == "PullRequestEvent":
                   action = (payload.get("action") or "updated").upper()
                   number = payload.get("number")
@@ -116,10 +117,16 @@ jobs:
               return f"- `{created}` `{label}` · [{repo}]({target_url})"
 
           lines = []
+          seen = set()
           for event in events:
               line = summarize(event)
-              if line:
-                  lines.append(line)
+              if not line:
+                  continue
+              key = line.split(" · ", 1)[0] + " · " + line.rsplit(" · ", 1)[-1]
+              if key in seen:
+                  continue
+              seen.add(key)
+              lines.append(line)
               if len(lines) == 4:
                   break
 
