@@ -55,7 +55,12 @@ jobs:
               event_type = event.get("type", "")
               payload = event.get("payload") or {}
               repo = (event.get("repo") or {}).get("name", "")
+              actor = (event.get("actor") or {}).get("login", "")
               created = (event.get("created_at") or "")[:10]
+
+              # Ignore automation and this profile repository's own activity.
+              if actor.endswith("[bot]") or repo.lower() == "kirtanswamy/kirtanswamy":
+                  return None
 
               # Keep links and labels predictable when rendering API data as Markdown.
               if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
