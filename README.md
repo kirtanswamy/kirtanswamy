@@ -46,7 +46,7 @@ MODE      prototype → test → refine → ship
 | Project | The idea | Links |
 |:--|:--|:--|
 | **BUSHO** <br/><sub>Public Health Tech</sub> | A frontline stockout coordination and reporting layer for PHCs, HWCs / Ayushman Arogya Mandirs, and Jan Aushadhi Kendras. Includes an Expo-based worker app with Supabase. Designed to support dated observations, review, and fulfilment evidence — **not replace official inventory registers or procurement authority**. | [Live site](https://busho.de5.net/) · [Source](https://github.com/kirtanswamy/BUSHO) · [![stars](https://img.shields.io/github/stars/kirtanswamy/BUSHO?style=flat-square&color=22C55E&labelColor=0d1117)](https://github.com/kirtanswamy/BUSHO/stargazers) |
-| **ElectroLab** <br/><sub>Interactive Engineering</sub> | A browser-based circuit simulator and lab environment, including a Shockley diode model and interactive sweeps. | [Repository](https://github.com/kirtanswamy/ElectroLab) <br/><sub>Source currently private</sub> |
+| **ElectroLab** <br/><sub>Interactive Engineering</sub> | A browser-based circuit simulator and lab environment, including a Shockley diode model and interactive sweeps. | [Repository (private)](https://github.com/kirtanswamy/ElectroLab) |
 | **Chhutti ke Baad** <br/><sub>Creative Web</sub> | A nostalgic Indian ambient web experience: after-school atmosphere, room-lighting modes, and little details that feel like home. | [Live site](https://chhutti-ke-baad.vercel.app/) · [Source](https://github.com/kirtanswamy/chhutti-ke-baad) · [![stars](https://img.shields.io/github/stars/kirtanswamy/chhutti-ke-baad?style=flat-square&color=22C55E&labelColor=0d1117)](https://github.com/kirtanswamy/chhutti-ke-baad/stargazers) |
 
 ### `04 / STACK`
@@ -82,7 +82,7 @@ MODE      prototype → test → refine → ship
 <sub>Latest public GitHub events · refreshed daily by GitHub Actions</sub>
 
 <!--RECENT_ACTIVITY:start-->
-- `BOOT` · Waiting for the first scheduled activity refresh.
+- `READY` · Public activity stream refreshes daily at 06:47 IST.
 <!--RECENT_ACTIVITY:end-->
 
 ### `07 / CONNECT`
