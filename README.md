@@ -33,8 +33,6 @@
   <sub>Live public GitHub metrics · contributions and pull requests cover the last 12 months</sub>
 </div>
 
-
-
 ---
 
 ### <code>02 / WHAT I WORK ON</code>
